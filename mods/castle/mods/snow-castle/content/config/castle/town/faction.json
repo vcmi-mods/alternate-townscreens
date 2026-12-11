@@ -4,7 +4,7 @@
 			"120px" : "castle/creature-bg-120px.png",
 			"130px" : "castle/creature-bg-130px.png"
 		},
-		"nativeTerrain" : "snow",
+		"nativeTerrain" : ["snow"],
 		"town" : {
 			"buildingsIcons" : "castle/town-hall.def",
 			"guildWindow" : "castle/town-screen/mage-guild.png",

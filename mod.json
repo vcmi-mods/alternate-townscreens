@@ -3,6 +3,7 @@
 	"description" : "A collection of various townscreens mods",
 	"author" : "",
 	"version" : "1.0.4",
+	"compatibility" : { "min" : "1.8.0" },
 	"modType" : "Graphical",
 	"contact" : "",
 	"changelog" : {

@@ -1,6 +1,6 @@
 {
 	"core:tower" : {
-		"nativeTerrain" : "sand",
+		"nativeTerrain" : ["sand"],
 		"creatureBackground" : {
 			"120px" : "Sand Tower/TPCASTOW",
 			"130px" : "Sand Tower/CRBKGTOW"
